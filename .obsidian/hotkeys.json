@@ -1,4 +1,30 @@
 {
+  "app:toggle-left-sidebar": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "B"
+    }
+  ],
+  "app:toggle-right-sidebar": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "B"
+    }
+  ],
+  "editor:toggle-bold": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "B"
+    }
+  ],
   "switcher:open": [
     {
       "modifiers": [
@@ -16,79 +42,20 @@
       "key": "P"
     }
   ],
-  "omnisearch:show-modal": [
+  "app:go-back": [
     {
       "modifiers": [
         "Mod"
       ],
-      "key": "O"
+      "key": "["
     }
   ],
-  "omnisearch:show-modal-infile": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "O"
-    }
-  ],
-  "notebook-navigator:search-vault": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "F"
-    }
-  ],
-  "notebook-navigator:open-shortcut-2": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "2"
-    }
-  ],
-  "notebook-navigator:open-shortcut-3": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "3"
-    }
-  ],
-  "notebook-navigator:open-daily-note": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "`"
-    }
-  ],
-  "notebook-navigator:open-shortcut-1": [
-    {
-      "modifiers": [
-        "Alt"
-      ],
-      "key": "1"
-    }
-  ],
-  "editor:toggle-bold": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "B"
-    }
-  ],
-  "notebook-navigator:open": [
+  "app:go-forward": [
     {
       "modifiers": [
         "Mod"
       ],
-      "key": "A"
+      "key": "]"
     }
   ],
   "backlink:open": [
@@ -98,23 +65,6 @@
         "Shift"
       ],
       "key": "K"
-    }
-  ],
-  "app:toggle-left-sidebar": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "B"
-    }
-  ],
-  "app:toggle-right-sidebar": [
-    {
-      "modifiers": [
-        "Alt",
-        "Mod"
-      ],
-      "key": "B"
     }
   ],
   "file-explorer:new-folder": [
