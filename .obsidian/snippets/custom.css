@@ -8,4 +8,14 @@
   font-size: calc(var(--font-text-size) * 0.9);
 }
 
+/* Mermaid: el SVG trae font: 16px en línea; !important lo iguala al texto de la nota. */
+.mermaid svg {
+  font-size: var(--font-text-size) !important;
+}
+
+/* Mermaid: el renderizador (clase pele) agrega botones de zoom +/− a cada diagrama. */
+.pele-zoom {
+  display: none !important;
+}
+
 /* Otros ajustes de estilo van aquí, cada uno con su comentario. */
